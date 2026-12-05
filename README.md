@@ -52,14 +52,14 @@ To control the status of the given lamp by using two-way switches.
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
-<img width="730" height="1280" alt="image" src="https://github.com/user-attachments/assets/bf93afc5-a4cd-4e32-a00c-04fa88ba6989" />
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| :---: | :---: | :---: | :---: |
+| 1 | OFF | OFF | ON |
+| 2 | OFF | ON | OFF |
+| 3 | ON | OFF | OFF |
+| 4 | ON | ON | ON |
+
 
 ## B. CROSS CONNECTION
 
@@ -70,14 +70,14 @@ To control the status of the given lamp by using two-way switches.
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
-<img width="1241" height="1092" alt="image" src="https://github.com/user-attachments/assets/65baa970-c3ef-4dfc-8df5-806c0ca93778" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| Mode | $S_1$ | $S_2$ | Lamp |
+| :---: | :---: | :---: | :---: |
+| 1 | OFF | OFF | OFF |
+| 2 | OFF | ON | ON |
+| 3 | ON | OFF | ON |
+| 4 | ON | ON | OFF |
+
 
 ## SIMULATION USING PROTEUS
 
