@@ -71,7 +71,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Tabulation 2: Truth table – cross connection
 
-| Mode | $S_1$ | $S_2$ | Lamp |
+| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 | :---: | :---: | :---: | :---: |
 | 1 | OFF | OFF | OFF |
 | 2 | OFF | ON | ON |
